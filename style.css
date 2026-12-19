@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alpukat Buah Nikmat Kaya Manfaat</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: 'Lucida Sans', Verdana, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: blueviolet;
+        }
+
+        h2 {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        p {
+            text-align: justify;
+            width: fit-content;
+        }
+
+        .center {
+            width: 300px !important;
+            height: auto !important;
+            max-width: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .foto {
+            background-color: black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .foto img {
+            width: 23%;
+            height: 100px;
+            object-fit: cover;
+            margin: 2px;
+        }
+
+        .cod {
+            margin: auto;
+            width: 80%;
+        }
+
+        .cod p {
+            background-color: aqua;
+            border: 1px dotted red;
+            text-align: center;
+            font-weight: bold;
+            color: blue;
+            padding: 10px;
+        }
+
+        .promo {
+            text-align: center;
+            color: red;
+            font-weight: bold;
+        }
+
+        .harga {
+            font-size: 20px;
+        }
+
+        .tombol {
+            display: block;
+            width: fit-content;
+            margin: 20px auto;
+            background-color: orange;
+            color: red;
+            padding: 8px 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+            padding: 5px;
+        }
+
+        .tabel-harga {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        .tabel-harga th {
+            background-color: steelblue;
+            color: white;
+        }
+
+        .tabel-harga th,
+        .tabel-harga td {
+            border: 1px solid lightgray;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .tabel-harga tr:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        .manfaat {
+            width: 100%;
+            max-width: 650px;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Alpukat Buah Nikmat Kaya Manfaat</h1>
+
+    <img
+        class="center"
+        src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578"
+        alt="Buah alpukat">
+
+    <p>
+        Alpukat merupakan buah yang memiliki kandungan lemak tak jenuh,
+        vitamin, mineral, dan serat. Buah ini dapat menjadi bagian dari
+        pola makan sehat serta bisa diolah menjadi berbagai makanan
+        dan minuman yang lezat.
+    </p>
+
+    <h2>Galeri Buah Alpukat</h2>
+
+    <div class="foto">
+        <img
+            src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578"
+            alt="Alpukat pertama">
+
+        <img
+            src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578"
+            alt="Alpukat kedua">
+
+        <img
+            src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578"
+            alt="Alpukat ketiga">
+
+        <img
+            src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578"
+            alt="Alpukat keempat">
+    </div>
+
+    <h1>Anda Ingin Buah Alpukat?</h1>
+
+    <div class="promo">
+        <h2>Penawaran Khusus Bagi Anda</h2>
+
+        <p class="promo harga">
+            Harga 1 Kg Rp35.000<br>
+            Nah, sekarang Rp25.000 saja!<br>
+            Bagaimana? Tertarik!
+        </p>
+    </div>
+
+    <div class="cod">
+        <p>
+            PEMBAYARAN DI TEMPAT / COD<br>
+            Hanya untuk Jakarta, Bekasi, dan Depok.<br>
+            POTONGAN ONGKIR Rp5.000<br>
+            UNTUK PEMBELIAN VIA TRANSFER
+        </p>
+    </div>
+
+    <a href="#tabel" class="tombol">PESAN SEKARANG</a>
+
+    <h2>Manfaat Buah Alpukat</h2>
+
+    <p>
+        Berikut beberapa kandungan dan manfaat alpukat:
+    </p>
+
+    <p>
+        <span class="highlight">Vitamin E:</span>
+        membantu melindungi sel dari kerusakan akibat radikal bebas.
+    </p>
+
+    <p>
+        <span class="highlight">Vitamin K:</span>
+        berperan dalam proses pembekuan darah.
+    </p>
+
+    <p>
+        <span class="highlight">Serat:</span>
+        membantu menjaga kesehatan pencernaan.
+    </p>
+
+    <h2 id="tabel">Daftar Harga Alpukat</h2>
+
+    <table class="tabel-harga">
+        <tr>
+            <th>No</th>
+            <th>Jenis Alpukat</th>
+            <th>Harga 1 Kg</th>
+            <th>Harga 2 Kg</th>
+            <th>Harga 3 Kg</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Alpukat Mentega</td>
+            <td>Rp35.000</td>
+            <td>Rp65.000</td>
+            <td>Rp90.000</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Alpukat Miki</td>
+            <td>Rp50.000</td>
+            <td>Rp90.000</td>
+            <td>Rp135.000</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Alpukat Aligator</td>
+            <td>Rp30.000</td>
+            <td>Rp55.000</td>
+            <td>Rp80.000</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Alpukat Kendil</td>
+            <td>Rp40.000</td>
+            <td>Rp75.000</td>
+            <td>Rp100.000</td>
+        </tr>
+    </table>
+
+</body>
+</html>
